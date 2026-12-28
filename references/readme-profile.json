@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 139｜Text-encoded Linear Fields: translates the key outline, direction and proportions of a photo into a generative linear abstraction of many hairline horizontal and vertical lines, repeated sequences and occasional bends on an orthogonal grid, like plotter art, so it reads as a rational abstract structure from afar and only faintly reveals the subject up close; real letterforms from the subject's name, place or theme may be broken up and woven into the lines. A few colours from the photo separate line layers on pale paper, the motif stays small in large clean whitespace, and text is minimal coordinates or edge notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-139 or asks for plotter art, parametric line composition, text-based generative abstraction from a photo.",
-  "short_description": "文字编码线场志：把照片编码成极细的横竖线场，远看是抽象结构，近看才认出原物",
+  "short_description": "极细横竖线·绘图仪走笔·方格坐标纸：把照片编码成极细的横竖线场，远看是抽象结构，近看才认出原物",
   "zh-CN": {
-    "name": "文字编码线场志",
+    "name": "极细横竖线·绘图仪走笔·方格坐标纸",
+    "old_name": "文字编码线场志",
+    "open": "草莓、烟雾和花枝，全被拆成了一根根极细的横竖线。背景退成大片浅纸，轮廓靠线条的疏密排出来。",
+    "points": [
+      {
+        "title": "一篮草莓也有坐标",
+        "text": "草莓篮那张，方向盘和黑座椅都没画，大片纸空了出来。右上角点着一个小红块，旁边印着一组经纬度。车厢没了，靠这组数字，一篮水果反倒有了行踪。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "用直横线排出来的烟",
+        "text": "香烟那张，翻卷的烟雾是拿一道道水平细线拼出来的。虚软的烟换成规整线纹，像针式打印机打出的纸，摸上去平展硬挺。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "线条分两路干活：局部加密的彩色短线负责抢眼，靠疏密织出轮廓；拉向纸边的稀疏长线配浅纸托底，定出纵横坐标。写提示词时说清分工，画面就整齐了。",
+    "trick_prompt": "浅色纸面，主体用极细横竖线按正交网格显形，不铺色块；原图主色给局部密集短线，稀疏长线拉向纸边托底，留大片空场。",
+    "when": "轮廓清楚、带点亮色的照片就能用：一篮草莓、一盏暖灯，或者荒漠里的红车。",
     "tagline": "把照片编码成一小片极细的横竖线场，远看是抽象结构，近看才隐约认出原物。",
     "look": "这一款不是转绘，而是抽象：主体的关键轮廓、方向和比例，通过大量极细的水平线、垂直线、重复序列和少量折线在正交网格上慢慢显形，像绘图仪画出的作品。线距、长短、密度、断裂和错位形成节奏；如果照片有合适的名称、地点或主题，可以把几个真实字形拆开、延伸，织进线里。几种来自照片的颜色只用来区分线的层级和方向，没有大色块和渐变。线场只是一小块，其余是大片浅色纸面空白；文字只作坐标或边缘注记。",
     "traits": [
