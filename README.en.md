@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 139｜Text-encoded Linear Fields
+# XXD Panel 139｜Fine Horizontals and Verticals · Plotter Drawing · Graph Paper
 
 **Encodes your photo as a small field of hairline horizontal and vertical lines: abstract from afar, faintly recognisable up close.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Strawberries, smoke and flower stems are all broken down into very fine horizontal and vertical lines. The background recedes into broad areas of pale paper, while the lines' spacing builds the contours.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A basket of strawberries on a grid"><br><strong>A basket of strawberries on a grid</strong><br>The strawberry basket image leaves out the steering wheel and black seats, opening up a broad area of paper. A small red square marks a point in the upper right, with the coordinates printed to its right. With the car interior gone, those numbers give a simple basket of fruit its own whereabouts.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Smoke in straight lines"><br><strong>Smoke in straight lines</strong><br>In the cigarette image, curling smoke is pieced together from rows of fine horizontal lines. The soft smoke becomes a regular line pattern, like a sheet from a dot matrix printer: visually flat and crisp.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The lines do two jobs. Dense, coloured short strokes draw the eye and build contours through their spacing. Sparse, long lines reaching towards the paper's edges, with the pale paper beneath them, establish the horizontal and vertical coordinates. Spell out those roles in the prompt and the image will feel orderly.
+
+Copy this line:
+
+> Pale paper background; the subject takes shape in very fine horizontal and vertical lines on an orthogonal grid, with no solid colour fills. Use the main colours of the subject for dense clusters of short strokes; let sparse long lines reach towards the paper's edges and support the image, leaving broad open areas.
+
+**When to use it:** Try it with photos that have clear contours and a touch of bright colour: a basket of strawberries, a warm lamp, or a red car in the desert.
+
+**Formerly:** Text-encoded Linear Fields<br>**Keywords:** Text-encoded linear abstraction · Hairline orthogonal grid · Plotter-drawn rhythm · Colours from the photo · Generous whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 139 prompt.
 
-- **What it looks like:** This is abstraction, not a redraw. The subject's key outline, direction and proportions slowly emerge from many hairline horizontal and vertical lines, repeated sequences and a few bends on an orthogonal grid, like a plotter drawing. Spacing, length, density, breaks and offsets set the rhythm; if the photo has a fitting name, place or theme, a few real letterforms may be broken apart, extended and woven into the lines. A few colours from the photo only separate line layers and directions, with no large colour blocks or gradients. The line field is just a small patch, the rest is wide pale paper, and text appears only as coordinates or edge notes.
-- **Keywords:** Text-encoded linear abstraction · Hairline orthogonal grid · Plotter-drawn rhythm · Colours from the photo · Generous whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

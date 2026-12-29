@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 139｜Text-encoded Linear Fields: translates the key outline, direction and proportions of a photo into a generative linear abstraction of many hairline horizontal and vertical lines, repeated sequences and occasional bends on an orthogonal grid, like plotter art, so it reads as a rational abstract structure from afar and only faintly reveals the subject up close; real letterforms from the subject's name, place or theme may be broken up and woven into the lines. A few colours from the photo separate line layers on pale paper, the motif stays small in large clean whitespace, and text is minimal coordinates or edge notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-139 or asks for plotter art, parametric line composition, text-based generative abstraction from a photo.",
+  "skill_description": "XXD Panel 139｜Fine Horizontals and Verticals · Plotter Drawing · Graph Paper: translates the key outline, direction and proportions of a photo into a generative linear abstraction of many hairline horizontal and vertical lines, repeated sequences and occasional bends on an orthogonal grid, like plotter art, so it reads as a rational abstract structure from afar and only faintly reveals the subject up close; real letterforms from the subject's name, place or theme may be broken up and woven into the lines. A few colours from the photo separate line layers on pale paper, the motif stays small in large clean whitespace, and text is minimal coordinates or edge notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-139 or asks for plotter art, parametric line composition, text-based generative abstraction from a photo. Formerly Text-encoded Linear Fields.",
   "short_description": "极细横竖线·绘图仪走笔·方格坐标纸：把照片编码成极细的横竖线场，远看是抽象结构，近看才认出原物",
   "zh-CN": {
     "name": "极细横竖线·绘图仪走笔·方格坐标纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Text-encoded Linear Fields",
+    "name": "Fine Horizontals and Verticals · Plotter Drawing · Graph Paper",
+    "old_name": "Text-encoded Linear Fields",
+    "open": "Strawberries, smoke and flower stems are all broken down into very fine horizontal and vertical lines. The background recedes into broad areas of pale paper, while the lines' spacing builds the contours.",
+    "points": [
+      {
+        "title": "A basket of strawberries on a grid",
+        "text": "The strawberry basket image leaves out the steering wheel and black seats, opening up a broad area of paper. A small red square marks a point in the upper right, with the coordinates printed to its right. With the car interior gone, those numbers give a simple basket of fruit its own whereabouts.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Smoke in straight lines",
+        "text": "In the cigarette image, curling smoke is pieced together from rows of fine horizontal lines. The soft smoke becomes a regular line pattern, like a sheet from a dot matrix printer: visually flat and crisp.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "The lines do two jobs. Dense, coloured short strokes draw the eye and build contours through their spacing. Sparse, long lines reaching towards the paper's edges, with the pale paper beneath them, establish the horizontal and vertical coordinates. Spell out those roles in the prompt and the image will feel orderly.",
+    "trick_prompt": "Pale paper background; the subject takes shape in very fine horizontal and vertical lines on an orthogonal grid, with no solid colour fills. Use the main colours of the subject for dense clusters of short strokes; let sparse long lines reach towards the paper's edges and support the image, leaving broad open areas.",
+    "when": "Try it with photos that have clear contours and a touch of bright colour: a basket of strawberries, a warm lamp, or a red car in the desert.",
     "tagline": "Encodes your photo as a small field of hairline horizontal and vertical lines: abstract from afar, faintly recognisable up close.",
     "look": "This is abstraction, not a redraw. The subject's key outline, direction and proportions slowly emerge from many hairline horizontal and vertical lines, repeated sequences and a few bends on an orthogonal grid, like a plotter drawing. Spacing, length, density, breaks and offsets set the rhythm; if the photo has a fitting name, place or theme, a few real letterforms may be broken apart, extended and woven into the lines. A few colours from the photo only separate line layers and directions, with no large colour blocks or gradients. The line field is just a small patch, the rest is wide pale paper, and text appears only as coordinates or edge notes.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "文字符号の線場",
-    "tagline": "写真をごく細い縦横の線の小さな場に符号化します。遠くからは抽象構造、近づくとかすかに元の姿が見えます。",
+    "name": "極細の縦横線・プロッタードローイング・方眼紙",
+    "old_name": "文字符号の線場",
+    "open": "いちごも煙も花枝も、極細の縦横線にほどかれています。背景には広い淡色の紙面を取り、線の間隔で輪郭を浮かび上がらせています。",
+    "points": [
+      {
+        "title": "いちごの籠にも座標",
+        "text": "いちごの籠の絵では、ハンドルと黒い座席を描かず、紙の余白を大きく取っています。右上には小さな赤い四角があり、そのそばに緯度と経度が印刷されています。車内が消えたことで、この座標が籠のいちごの居場所を思わせます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "水平線で組み立てた煙",
+        "text": "煙草の絵では、渦巻く煙を何本もの細い水平線で組み立てています。ふわりとした煙を整った線の模様に置き換えると、ドットインパクトプリンターで印字したような、平らで張りのある印象になります。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "線に役割を分けます。部分的に密度を上げた色付きの短い線で目を引き、線の間隔で輪郭を描き出します。紙の端まで伸びるまばらな長い線は、淡い紙面とともに縦横の座標を定めます。プロンプトで役割をはっきり書くと、画面が整います。",
+    "trick_prompt": "淡い紙面。主題は色面で塗らず、極細の縦横線を直交する格子に沿って走らせ、形を表す。元画像の主な色を部分的に密集した短い線に使い、まばらな長い線を紙の端まで伸ばして縦横の座標を定める。広い余白を残す。",
+    "when": "輪郭がはっきりしていて、少し明るい色のある写真なら使えます。いちごの籠、暖かなランプ、砂漠の赤い車などです。",
+    "tagline": "写真を極細の縦横線が広がる小さな場に置き換えます。遠くからは抽象的な構造に見え、近づくと元のモチーフがうっすら見えてきます。",
     "look": "これは描き写しではなく抽象化です。主役の要となる輪郭、向き、比率が、直交グリッド上の無数のごく細い水平線と垂直線、繰り返しの並び、わずかな折れ線から少しずつ浮かび上がり、プロッターで描いた作品のように見えます。線の間隔、長さ、密度、途切れ、ずれがリズムをつくり、写真にふさわしい名前、場所、テーマがあれば、実際の字形をいくつか分解し、伸ばして線の中に織り込みます。写真から取った数色は線の階層や向きを分けるためだけに使い、大きな色面やグラデーションはありません。線の場は小さな一角だけで、残りは淡い紙の大きな余白。文字は座標や端の注記として置くだけです。",
     "traits": [
-      "文字符号の線的抽象",
-      "ごく細い直交グリッド",
-      "プロッターの線のリズム",
-      "写真から取った色",
-      "積極的な大きな余白"
+      "文字で符号化した線の抽象表現",
+      "極細の直交グリッド",
+      "プロッタードローイングの線のリズム",
+      "写真から拾った色",
+      "余白をたっぷり取る構成"
     ],
     "good": [
       "輪郭や比率に特徴のある主役：塔、橋、ビル、木のシルエット",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "문자 인코딩 선장",
-    "tagline": "사진을 아주 가는 가로세로 선의 작은 선장으로 인코딩합니다. 멀리서는 추상 구조, 가까이서야 원래 모습이 어렴풋이 보입니다.",
+    "name": "가느다란 가로세로선 · 플로터 드로잉 · 모눈종이",
+    "old_name": "문자 인코딩 선장",
+    "open": "딸기와 연기, 꽃가지가 모두 가느다란 가로세로선으로 풀려 있어요. 바탕은 넓은 연한 종이로 비워 두고, 선의 간격과 밀도로 윤곽을 만들어요.",
+    "points": [
+      {
+        "title": "딸기 바구니에도 좌표가",
+        "text": "딸기 바구니 그림은 핸들과 검은 좌석을 빼고 넓은 종이 여백을 남겼어요. 오른쪽 위의 작은 빨간 네모 옆에는 위도와 경도가 적혀 있어요. 차 안은 사라졌는데, 그 숫자 덕분에 과일 바구니에 오히려 위치가 생겼어요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "곧은 가로선으로 만든 연기",
+        "text": "담배 그림의 굽이치는 연기는 가느다란 수평선 여러 줄로 짜였어요. 흐릿하고 부드러운 연기를 반듯한 선무늬로 바꾸니, 도트 매트릭스 프린터로 뽑은 종이처럼 평평하고 단단해 보여요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "선은 두 갈래로 역할을 나눠요. 부분적으로 빽빽한 색 짧은 선은 시선을 끌고, 간격을 조절해 윤곽을 짜요. 종이 가장자리 쪽으로 뻗는 성긴 긴 선은 연한 종이 바탕과 함께 가로세로 좌표를 잡아요. 프롬프트에 역할을 분명히 적으면 화면이 정돈돼요.",
+    "trick_prompt": "밝은 종이 바탕, 주제를 가느다란 가로세로선으로 직교 격자에 따라 드러내고 색면은 깔지 않기. 원본의 주요 색은 부분적으로 빽빽한 짧은 선에 사용하고, 성긴 긴 선은 종이 가장자리까지 뻗어 바탕을 받치기. 넓은 여백 남기기.",
+    "when": "윤곽이 뚜렷하고 밝은 색이 조금 있는 사진이면 잘 어울려요. 딸기 바구니, 따뜻한 조명 하나, 사막의 빨간 차처럼요.",
+    "tagline": "사진을 아주 가느다란 가로세로선이 촘촘히 놓인 작은 영역으로 인코딩해요. 멀리서는 추상적인 구조로 보이고, 가까이서야 원래 피사체가 어렴풋이 보여요.",
     "look": "이것은 옮겨 그리기가 아니라 추상화입니다. 주인공의 핵심 윤곽, 방향, 비율이 직교 격자 위의 수많은 아주 가는 수평선과 수직선, 반복되는 배열, 몇 개의 꺾인 선에서 천천히 드러나 플로터로 그린 작품처럼 보입니다. 선 간격, 길이, 밀도, 끊김, 어긋남이 리듬을 만들고, 사진에 어울리는 이름이나 장소, 주제가 있으면 실제 글자 몇 개를 분해하고 늘여 선 속에 짜 넣습니다. 사진에서 가져온 몇 가지 색은 선의 층위와 방향을 구분하는 데만 쓰며 큰 색면이나 그러데이션은 없습니다. 선장은 작은 한 부분일 뿐 나머지는 넓은 연한 종이 여백이고, 글은 좌표나 가장자리 주석으로만 둡니다.",
     "traits": [
-      "문자 인코딩 선형 추상",
-      "아주 가는 직교 격자",
-      "플로터 선의 리듬",
-      "사진에서 뽑은 색",
-      "적극적인 넓은 여백"
+      "문자로 인코딩한 선형 추상",
+      "아주 가느다란 직교 격자",
+      "플로터 드로잉의 리듬",
+      "사진에서 가져온 색",
+      "넉넉한 여백"
     ],
     "good": [
       "윤곽과 비율이 특징적인 주인공: 탑, 다리, 건물, 나무의 실루엣",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "حقول خطية بترميز النص",
-    "tagline": "يرمّز صورتك في حقل صغير من خطوط أفقية وعمودية بالغة الرقة: تجريد من بعيد، وملامح خافتة من قريب.",
+    "name": "خطوط دقيقة أفقية ورأسية · خطوط الراسمة · ورق مربعات",
+    "old_name": "حقول خطية بترميز النص",
+    "open": "تتحول الفراولة والدخان وأغصان الزهور إلى خطوط أفقية ورأسية دقيقة جداً. يتراجع الخلف إلى مساحات واسعة بلون الورق الفاتح، وترسم كثافة الخطوط حدود الأشكال.",
+    "points": [
+      {
+        "title": "سلة فراولة لها إحداثيات",
+        "text": "في معالجة سلة الفراولة، لا يظهر المقود ولا المقاعد السوداء، وتبقى مساحة كبيرة بلون الورق. في أعلى اليمين علامة حمراء صغيرة، وبجوارها مجموعة من إحداثيات خطوط الطول والعرض. اختفت مقصورة السيارة، لكن هذه الأرقام تمنح سلة الفاكهة موقعاً يمكن تحديده.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "دخان من خطوط أفقية",
+        "text": "في صورة السيجارة، يتكوّن الدخان المتلوّي من خطوط أفقية رفيعة متراصة. يتحول الدخان الناعم إلى نسيج خطي منتظم، كأنه خرج من طابعة إبرية على ورق مسطح ومتماسك.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "تعمل الخطوط في مسارين: تبرز الخطوط القصيرة الملوّنة والمتقاربة مواضع محددة، وتبني حدود الشكل بتفاوت كثافتها؛ أما الخطوط الطويلة والمتباعدة، الممتدة نحو حافة الورق، فتحدد المحورين وتستند إلى لون الورق الفاتح. اذكر وظيفة كل مسار في الموجّه، فينتظم المشهد.",
+    "trick_prompt": "سطح ورقي فاتح، يظهر العنصر بخطوط أفقية ورأسية دقيقة جداً ضمن شبكة متعامدة، من دون مساحات لونية مصمتة؛ استخدم الألوان الرئيسية للصورة في خطوط قصيرة كثيفة وموضعية، ومدّ خطوطاً طويلة متباعدة نحو حافة الورق لتدعم التكوين، مع ترك مساحات واسعة فارغة.",
+    "when": "يناسب الصور ذات الحدود الواضحة ولمسات اللون الزاهي: سلة فراولة، أو مصباح دافئ، أو سيارة حمراء في الصحراء.",
+    "tagline": "ترمّز صورتك في حقل صغير من خطوط أفقية ورأسية بالغة الدقة: تبدو بنية تجريدية من بعيد، ولا تكاد تُعرَف ملامح الشيء المصوَّر إلا عن قرب.",
     "look": "هذا تجريد لا إعادة رسم. يظهر الخط الخارجي الأساسي للعنصر واتجاهه ونسبه تدريجياً من خطوط أفقية وعمودية كثيرة بالغة الرقة ومتواليات متكررة وبعض الانكسارات على شبكة متعامدة، كرسم آلة الراسم. يصنع التباعد والطول والكثافة والانقطاع والإزاحة الإيقاع؛ وإن كان للصورة اسم أو مكان أو موضوع مناسب، فقد تُفكَّك بضعة حروف حقيقية وتُمدّ وتُنسج في الخطوط. تُستخدم ألوان قليلة من الصورة للتمييز بين طبقات الخطوط واتجاهاتها فقط، بلا مساحات لونية كبيرة ولا تدرّجات. حقل الخطوط بقعة صغيرة فقط، والباقي ورق فاتح واسع، والنص يظهر إحداثيات أو ملاحظات على الحافة لا غير.",
     "traits": [
-      "تجريد خطي بترميز النص",
-      "شبكة متعامدة بالغة الرقة",
-      "إيقاع آلة الراسم",
-      "ألوان من الصورة",
-      "فراغ واسع مقصود"
+      "تجريد خطي بترميز نصي",
+      "شبكة متعامدة بخطوط بالغة الدقة",
+      "إيقاع خطوط الراسمة",
+      "ألوان مأخوذة من الصورة",
+      "مساحات فارغة واسعة"
     ],
     "good": [
       "عناصر ذات خطوط خارجية ونسب مميزة: برج، جسر، مبنى، ظلّ شجرة",

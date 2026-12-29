@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 139"
   short_description: "极细横竖线·绘图仪走笔·方格坐标纸：把照片编码成极细的横竖线场，远看是抽象结构，近看才认出原物"
-  default_prompt: "Use $xxd-panel-139 to turn my photo into Text-encoded Linear Fields artwork."
+  default_prompt: "Use $xxd-panel-139 to turn my photo into Fine Horizontals and Verticals artwork."
